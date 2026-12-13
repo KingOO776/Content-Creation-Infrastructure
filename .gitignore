@@ -1,0 +1,18 @@
+# بيئات بايثون والمكتبات
+venvs/
+node_modules/
+__pycache__/
+*.pyc
+
+# موديلات كبيرة، setup.sh بينزلها
+models/
+vendor/
+fonts/*.ttf
+bin/
+
+# مخرجات الشغل
+work/
+output/
+*.mp4
+*.wav
+*.mp3

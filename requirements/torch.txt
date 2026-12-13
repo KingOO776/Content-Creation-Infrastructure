@@ -1,0 +1,9 @@
+# بيتسطب بعد torch نفسه (شوف setup.sh). اتجرب يوم 12 ديسمبر 2026.
+demucs
+deepfilternet==0.5.6
+realesrgan
+gfpgan
+soundfile
+opencv-python-headless
+scipy
+gdown

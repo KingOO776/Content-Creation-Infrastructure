@@ -1,0 +1,11 @@
+# الأدوات الخفيفة. النسخ دي هي اللي اتجربت يوم 12 ديسمبر 2026.
+edge-tts==7.4.2
+ffmpeg-normalize==1.46.2
+yt-dlp==2026.10.21
+moviepy==2.2.1
+pillow==11.3.0
+numpy==2.2.6
+rembg==2.0.69
+onnxruntime
+arabic-reshaper
+python-bidi
